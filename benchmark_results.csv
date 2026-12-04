@@ -1,0 +1,13 @@
+Scenario,Algorithm,Distance (km),Execution Time (seconds)
+Small Network,Brute Force,80,2.3e-05
+Small Network,Greedy,80,1.66e-05
+Small Network,Dynamic Programming,80,4.05e-05
+Small Network,Divide and Conquer,95,1.24e-05
+Medium Network,Brute Force,80,1.69e-05
+Medium Network,Greedy,80,6.2e-06
+Medium Network,Dynamic Programming,80,5.86e-05
+Medium Network,Divide and Conquer,82,9.9e-06
+Original Network,Brute Force,97,7.42e-05
+Original Network,Greedy,100,6.9e-06
+Original Network,Dynamic Programming,97,0.0001165
+Original Network,Divide and Conquer,127,1.07e-05
